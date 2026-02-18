@@ -1,6 +1,6 @@
 # SAMPLING ASSIGNMENT
-# Author: Kamya_Mehra_102213025_3C75
-# Date: 25 January 2025
+# Author: Vriti_102313063_3C73
+
 
 import pandas as pd
 data = pd.read_csv("Creditcard_data.csv")
@@ -84,3 +84,4 @@ for i, sample_size in enumerate(sample_sizes):
 # Display results
 results_df = pd.DataFrame(results)
 print(results_df)
+
